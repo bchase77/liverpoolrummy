@@ -3,7 +3,7 @@
 <!-- 
 --------
 -- BGA framework: © Gregory Isabelli <gisabelli@boardgamearena.com> & Emmanuel Colin <ecolin@boardgamearena.com>
--- TutorialRumOne implementation : © Bryan Chase <bryanchase@yahoo.com>
+-- TutorialRumOne implementation : © Bryan Chase <14956026+bchase77@users.noreply.github.com>
 -- 
 -- This code has been produced on the BGA studio platform for use on http://boardgamearena.com.
 -- See http://en.boardgamearena.com/#!doc/Studio for more information.
